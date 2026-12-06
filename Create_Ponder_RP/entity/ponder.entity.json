@@ -1,0 +1,28 @@
+{
+    "format_version": "1.10.0",
+    "minecraft:client_entity": {
+        "description": {
+            "identifier": "xh_create:ponder",
+            "materials": {
+                "default": "entity_alphatest"
+            },
+            "textures": {
+                "default": "textures/XIAOHELIU/CreatePonder/scene/creative_motor_ponder_scene_0"
+            },
+            "geometry": {
+                "default": "geometry.xh_create.creative_motor.ponder_scene_0"
+            },
+            "animations": {
+                "work": "animation.xh_create.creative_motor.ponder_scene_0.work"
+            },
+            "scripts": {
+                "animate": [
+                    "work"
+                ]
+            },
+            "render_controllers": [
+                "controller.render.default"
+            ]
+        }
+    }
+}

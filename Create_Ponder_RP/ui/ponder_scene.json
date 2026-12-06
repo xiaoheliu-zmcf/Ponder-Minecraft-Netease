@@ -1,0 +1,888 @@
+{
+    "main": {
+        "type": "screen",
+        "button_mappings": [
+            {
+                "to_button_id": "#ponder_close",
+                "from_button_id": "button.menu_cancel",
+                "mapping_type": "global"
+            },
+            {
+                "to_button_id": "#ponder_close",
+                "from_button_id": "button.menu_exit",
+                "mapping_type": "global"
+            },
+            {
+                "to_button_id": "#ponder_close",
+                "from_button_id": "button.menu_inventory_cancel",
+                "mapping_type": "global"
+            }
+        ],
+        "controls": [
+            {
+                "panel": {
+                    "type": "panel",
+                    "size": [
+                        512.0,
+                        512.0
+                    ],
+                    "controls": [
+                        {
+                            "black": {
+                                "type": "image",
+                                "size": [
+                                    4096.0,
+                                    4096.0
+                                ],
+                                "layer": 1,
+                                "clip_direction": "left",
+                                "clip_ratio": 0.0,
+                                "texture": "textures/XIAOHELIU/CreatePonder/ui/black",
+                                "controls": [
+                                    {
+                                        "progressb": {
+                                            "type": "image",
+                                            "offset": [
+                                                4.0,
+                                                121.5
+                                            ],
+                                            "size": [
+                                                218,
+                                                9
+                                            ],
+                                            "layer": 1,
+                                            "clip_direction": "left",
+                                            "clip_ratio": 0.0,
+                                            "nineslice_size": [
+                                                2.0,
+                                                2.0,
+                                                2.0,
+                                                2.0
+                                            ],
+                                            "texture": "textures/XIAOHELIU/CreatePonder/ui/text_bubble_frame",
+                                            "controls": [
+                                                {
+                                                    "progress_bar": {
+                                                        "type": "panel",
+                                                        "$clip_direction": "left",
+                                                        "$clip_ratio": 0.0,
+                                                        "$is_new_nine_slice": false,
+                                                        "$nine_slice_buttom": 0,
+                                                        "$nine_slice_left": 0,
+                                                        "$nine_slice_right": 0,
+                                                        "$nine_slice_top": 0,
+                                                        "$nineslice_size": [
+                                                            0,
+                                                            0,
+                                                            0,
+                                                            0
+                                                        ],
+                                                        "$progress_bar_empty_texture": "textures/XIAOHELIU/CreatePonder/ui/air",
+                                                        "$progress_bar_filled_texture": "textures/XIAOHELIU/CreatePonder/ui/progress_fill",
+                                                        "offset": [
+                                                            0.0,
+                                                            0.5
+                                                        ],
+                                                        "size": [
+                                                            212,
+                                                            5.0
+                                                        ],
+                                                        "layer": 8,
+                                                        "controls": [
+                                                            {
+                                                                "empty_progress_bar@netease_editor_template_namespace.empty_progress_bar": {}
+                                                            },
+                                                            {
+                                                                "filled_progress_bar@netease_editor_template_namespace.filled_progress_bar": {
+                                                                    "clip_direction": "left",
+                                                                    "clip_ratio": 0.0,
+                                                                    "is_new_nine_slice": false,
+                                                                    "nine_slice_buttom": 0,
+                                                                    "nine_slice_left": 0,
+                                                                    "nine_slice_right": 0,
+                                                                    "nine_slice_top": 0,
+                                                                    "nineslice_size": [
+                                                                        2,
+                                                                        2,
+                                                                        2,
+                                                                        2
+                                                                    ]
+                                                                }
+                                                            }
+                                                        ]
+                                                    }
+                                                },
+                                                {
+                                                    "seek_btn@common.button": {
+                                                        "type": "button",
+                                                        "$control_alpha": 1.0,
+                                                        "$default_texture": "textures/XIAOHELIU/CreatePonder/ui/air",
+                                                        "$hover_texture": "textures/XIAOHELIU/CreatePonder/ui/air",
+                                                        "$pressed_texture": "textures/XIAOHELIU/CreatePonder/ui/air",
+                                                        "$pressed_button_name": "#ponder_seek",
+                                                        "$label_text": "",
+                                                        "$label_color": [1, 1, 1],
+                                                        "$label_font_scale_factor": 1.0,
+                                                        "$label_font_size": "large",
+                                                        "$label_layer": 3,
+                                                        "$label_offset": [0, 0],
+                                                        "$is_new_nine_slice": false,
+                                                        "$nine_slice_buttom": 0,
+                                                        "$nine_slice_left": 0,
+                                                        "$nine_slice_right": 0,
+                                                        "$nine_slice_top": 0,
+                                                        "$nineslice_size": [0, 0, 0, 0],
+                                                        "$texture_layer": 2,
+                                                        "offset": [0.0, 2.0],
+                                                        "size": [218.0, 14.0],
+                                                        "layer": 20,
+                                                        "button_mappings": [],
+                                                        "default_control": "default",
+                                                        "hover_control": "hover",
+                                                        "is_handle_button_move_event": true,
+                                                        "pressed_control": "pressed",
+                                                        "bindings": [
+                                                            {
+                                                                "binding_type": "collection_details",
+                                                                "binding_collection_name": "",
+                                                                "binding_condition": "always_when_visible"
+                                                            }
+                                                        ],
+                                                        "controls": [
+                                                            {
+                                                                "default@netease_editor_template_namespace.default": {
+                                                                    "is_new_nine_slice": false,
+                                                                    "nine_slice_buttom": 0,
+                                                                    "nine_slice_left": 0,
+                                                                    "nine_slice_right": 0,
+                                                                    "nine_slice_top": 0,
+                                                                    "nineslice_size": [2, 2, 2, 2]
+                                                                }
+                                                            },
+                                                            {
+                                                                "hover@netease_editor_template_namespace.hover": {
+                                                                    "is_new_nine_slice": false,
+                                                                    "nine_slice_buttom": 0,
+                                                                    "nine_slice_left": 0,
+                                                                    "nine_slice_right": 0,
+                                                                    "nine_slice_top": 0,
+                                                                    "nineslice_size": [2, 2, 2, 2]
+                                                                }
+                                                            },
+                                                            {
+                                                                "pressed@netease_editor_template_namespace.pressed": {
+                                                                    "is_new_nine_slice": false,
+                                                                    "nine_slice_buttom": 0,
+                                                                    "nine_slice_left": 0,
+                                                                    "nine_slice_right": 0,
+                                                                    "nine_slice_top": 0,
+                                                                    "nineslice_size": [2, 2, 2, 2]
+                                                                }
+                                                            },
+                                                            {
+                                                                "button_label@netease_editor_template_namespace.button_label": {}
+                                                            }
+                                                        ]
+                                                    }
+                                                }
+                                            ]
+                                        }
+                                    },
+                                    {
+                                        "icon": {
+                                            "type": "image",
+                                            "offset": [
+                                                -156.0,
+                                                -115.0
+                                            ],
+                                            "size": [
+                                                22.0,
+                                                22.0
+                                            ],
+                                            "layer": 1,
+                                            "clip_direction": "left",
+                                            "clip_ratio": 0.0,
+                                            "nineslice_size": [
+                                                2.0,
+                                                2.0,
+                                                2.0,
+                                                2.0
+                                            ],
+                                            "texture": "textures/XIAOHELIU/CreatePonder/ui/text_bubble_frame",
+                                            "controls": [
+                                                {
+                                                    "item_renderer": {
+                                                        "type": "custom",
+                                                        "renderer": "inventory_item_renderer",
+                                                        "size": [
+                                                            18.0,
+                                                            18.0
+                                                        ],
+                                                        "layer": 1,
+                                                        "property_bag": {
+                                                            "#item_id_aux": 131072
+                                                        }
+                                                    }
+                                                },
+                                                {
+                                                    "image": {
+                                                        "type": "image",
+                                                        "offset": [
+                                                            75.0,
+                                                            0.5
+                                                        ],
+                                                        "size": [
+                                                            128.0,
+                                                            21.0
+                                                        ],
+                                                        "layer": 1,
+                                                        "clip_direction": "left",
+                                                        "clip_ratio": 0.0,
+                                                        "texture": "textures/XIAOHELIU/CreatePonder/ui/header_streak_thick"
+                                                    }
+                                                },
+                                                {
+                                                    "title": {
+                                                        "type": "label",
+                                                        "offset": [
+                                                            29.0,
+                                                            -4.5
+                                                        ],
+                                                        "size": [
+                                                            31,
+                                                            8
+                                                        ],
+                                                        "font_type": "default",
+                                                        "text": "思索......"
+                                                    }
+                                                }
+                                            ]
+                                        }
+                                    },
+                                    {
+                                        "pause@common.button": {
+                                            "type": "button",
+                                            "$control_alpha": 1.0,
+                                            "$default_texture": "textures/XIAOHELIU/CreatePonder/ui/side_button_bg_default",
+                                            "$hover_texture": "textures/XIAOHELIU/CreatePonder/ui/side_button_bg_hover",
+                                            "$is_new_nine_slice": false,
+                                            "$label_color": [
+                                                1,
+                                                1,
+                                                1
+                                            ],
+                                            "$label_font_scale_factor": 1.0,
+                                            "$label_font_size": "large",
+                                            "$label_layer": 3,
+                                            "$label_offset": [
+                                                0,
+                                                0
+                                            ],
+                                            "$label_text": "",
+                                            "$nine_slice_buttom": 0,
+                                            "$nine_slice_left": 0,
+                                            "$nine_slice_right": 0,
+                                            "$nine_slice_top": 0,
+                                            "$nineslice_size": [
+                                                0,
+                                                0,
+                                                0,
+                                                0
+                                            ],
+                                            "$pressed_button_name": "#ponder_pause",
+                                            "$pressed_texture": "textures/XIAOHELIU/CreatePonder/ui/side_button_bg_pressed",
+                                            "$texture_layer": 2,
+                                            "offset": [
+                                                -88.0,
+                                                103.0
+                                            ],
+                                            "size": [
+                                                22.0,
+                                                22.0
+                                            ],
+                                            "layer": 2,
+                                            "button_mappings": [],
+                                            "default_control": "default",
+                                            "hover_control": "hover",
+                                            "is_handle_button_move_event": true,
+                                            "pressed_control": "pressed",
+                                            "bindings": [
+                                                {
+                                                    "binding_type": "collection_details",
+                                                    "binding_collection_name": "",
+                                                    "binding_condition": "always_when_visible"
+                                                }
+                                            ],
+                                            "controls": [
+                                                {
+                                                    "image": {
+                                                        "type": "image",
+                                                        "size": [
+                                                            20.0,
+                                                            20.0
+                                                        ],
+                                                        "layer": 3,
+                                                        "clip_direction": "left",
+                                                        "clip_ratio": 0.0,
+                                                        "texture": "textures/XIAOHELIU/CreatePonder/ui/I_PAUSE"
+                                                    }
+                                                },
+                                                {
+                                                    "default@netease_editor_template_namespace.default": {
+                                                        "is_new_nine_slice": false,
+                                                        "nine_slice_buttom": 0,
+                                                        "nine_slice_left": 0,
+                                                        "nine_slice_right": 0,
+                                                        "nine_slice_top": 0,
+                                                        "nineslice_size": [
+                                                            2,
+                                                            2,
+                                                            2,
+                                                            2
+                                                        ]
+                                                    }
+                                                },
+                                                {
+                                                    "hover@netease_editor_template_namespace.hover": {
+                                                        "is_new_nine_slice": false,
+                                                        "nine_slice_buttom": 0,
+                                                        "nine_slice_left": 0,
+                                                        "nine_slice_right": 0,
+                                                        "nine_slice_top": 0,
+                                                        "nineslice_size": [
+                                                            2,
+                                                            2,
+                                                            2,
+                                                            2
+                                                        ]
+                                                    }
+                                                },
+                                                {
+                                                    "pressed@netease_editor_template_namespace.pressed": {
+                                                        "is_new_nine_slice": false,
+                                                        "nine_slice_buttom": 0,
+                                                        "nine_slice_left": 0,
+                                                        "nine_slice_right": 0,
+                                                        "nine_slice_top": 0,
+                                                        "nineslice_size": [
+                                                            2,
+                                                            2,
+                                                            2,
+                                                            2
+                                                        ]
+                                                    }
+                                                },
+                                                {
+                                                    "button_label@netease_editor_template_namespace.button_label": {}
+                                                }
+                                            ]
+                                        }
+                                    },
+                                    {
+                                        "replay@common.button": {
+                                            "type": "button",
+                                            "$control_alpha": 1.0,
+                                            "$default_texture": "textures/XIAOHELIU/CreatePonder/ui/side_button_bg_default",
+                                            "$hover_texture": "textures/XIAOHELIU/CreatePonder/ui/side_button_bg_hover",
+                                            "$is_new_nine_slice": false,
+                                            "$label_color": [
+                                                1,
+                                                1,
+                                                1
+                                            ],
+                                            "$label_font_scale_factor": 1.0,
+                                            "$label_font_size": "large",
+                                            "$label_layer": 3,
+                                            "$label_offset": [
+                                                0,
+                                                0
+                                            ],
+                                            "$label_text": "",
+                                            "$nine_slice_buttom": 0,
+                                            "$nine_slice_left": 0,
+                                            "$nine_slice_right": 0,
+                                            "$nine_slice_top": 0,
+                                            "$nineslice_size": [
+                                                0,
+                                                0,
+                                                0,
+                                                0
+                                            ],
+                                            "$pressed_button_name": "#ponder_replay",
+                                            "$pressed_texture": "textures/XIAOHELIU/CreatePonder/ui/side_button_bg_pressed",
+                                            "$texture_layer": 2,
+                                            "offset": [
+                                                -36.0,
+                                                103.0
+                                            ],
+                                            "size": [
+                                                22.0,
+                                                22.0
+                                            ],
+                                            "layer": 2,
+                                            "button_mappings": [],
+                                            "default_control": "default",
+                                            "hover_control": "hover",
+                                            "is_handle_button_move_event": true,
+                                            "pressed_control": "pressed",
+                                            "bindings": [
+                                                {
+                                                    "binding_type": "collection_details",
+                                                    "binding_collection_name": "",
+                                                    "binding_condition": "always_when_visible"
+                                                }
+                                            ],
+                                            "controls": [
+                                                {
+                                                    "image": {
+                                                        "type": "image",
+                                                        "size": [
+                                                            20.0,
+                                                            20.0
+                                                        ],
+                                                        "layer": 3,
+                                                        "clip_direction": "left",
+                                                        "clip_ratio": 0.0,
+                                                        "texture": "textures/XIAOHELIU/CreatePonder/ui/I_MTD_REPLAY"
+                                                    }
+                                                },
+                                                {
+                                                    "default@netease_editor_template_namespace.default": {
+                                                        "is_new_nine_slice": false,
+                                                        "nine_slice_buttom": 0,
+                                                        "nine_slice_left": 0,
+                                                        "nine_slice_right": 0,
+                                                        "nine_slice_top": 0,
+                                                        "nineslice_size": [
+                                                            2,
+                                                            2,
+                                                            2,
+                                                            2
+                                                        ]
+                                                    }
+                                                },
+                                                {
+                                                    "hover@netease_editor_template_namespace.hover": {
+                                                        "is_new_nine_slice": false,
+                                                        "nine_slice_buttom": 0,
+                                                        "nine_slice_left": 0,
+                                                        "nine_slice_right": 0,
+                                                        "nine_slice_top": 0,
+                                                        "nineslice_size": [
+                                                            2,
+                                                            2,
+                                                            2,
+                                                            2
+                                                        ]
+                                                    }
+                                                },
+                                                {
+                                                    "pressed@netease_editor_template_namespace.pressed": {
+                                                        "is_new_nine_slice": false,
+                                                        "nine_slice_buttom": 0,
+                                                        "nine_slice_left": 0,
+                                                        "nine_slice_right": 0,
+                                                        "nine_slice_top": 0,
+                                                        "nineslice_size": [
+                                                            2,
+                                                            2,
+                                                            2,
+                                                            2
+                                                        ]
+                                                    }
+                                                },
+                                                {
+                                                    "button_label@netease_editor_template_namespace.button_label": {}
+                                                }
+                                            ]
+                                        }
+                                    },
+                                    {
+                                        "next_or_last@common.button": {
+                                            "type": "button",
+                                            "$control_alpha": 1.0,
+                                            "$default_texture": "textures/XIAOHELIU/CreatePonder/ui/side_button_bg_default",
+                                            "$hover_texture": "textures/XIAOHELIU/CreatePonder/ui/side_button_bg_hover",
+                                            "$is_new_nine_slice": false,
+                                            "$label_color": [
+                                                1,
+                                                1,
+                                                1
+                                            ],
+                                            "$label_font_scale_factor": 1.0,
+                                            "$label_font_size": "large",
+                                            "$label_layer": 3,
+                                            "$label_offset": [
+                                                0,
+                                                0
+                                            ],
+                                            "$label_text": "",
+                                            "$next_or_last_see": false,
+                                            "$next_or_last_see|default": false,
+                                            "$nine_slice_buttom": 0,
+                                            "$nine_slice_left": 0,
+                                            "$nine_slice_right": 0,
+                                            "$nine_slice_top": 0,
+                                            "$nineslice_size": [
+                                                0,
+                                                0,
+                                                0,
+                                                0
+                                            ],
+                                            "$pressed_button_name": "#ponder_next_or_last",
+                                            "$pressed_texture": "textures/XIAOHELIU/CreatePonder/ui/side_button_bg_pressed",
+                                            "$texture_layer": 2,
+                                            "offset": [
+                                                -12.0,
+                                                103.0
+                                            ],
+                                            "size": [
+                                                22.0,
+                                                22.0
+                                            ],
+                                            "layer": 2,
+                                            "visible": "$next_or_last_see",
+                                            "button_mappings": [],
+                                            "default_control": "default",
+                                            "hover_control": "hover",
+                                            "is_handle_button_move_event": true,
+                                            "pressed_control": "pressed",
+                                            "bindings": [
+                                                {
+                                                    "binding_type": "collection_details",
+                                                    "binding_collection_name": "",
+                                                    "binding_condition": "always_when_visible"
+                                                }
+                                            ],
+                                            "controls": [
+                                                {
+                                                    "image": {
+                                                        "type": "image",
+                                                        "size": [
+                                                            20.0,
+                                                            20.0
+                                                        ],
+                                                        "layer": 3,
+                                                        "clip_direction": "left",
+                                                        "clip_ratio": 0.0,
+                                                        "texture": "textures/XIAOHELIU/CreatePonder/ui/I_MTD_RIGHT"
+                                                    }
+                                                },
+                                                {
+                                                    "default@netease_editor_template_namespace.default": {
+                                                        "is_new_nine_slice": false,
+                                                        "nine_slice_buttom": 0,
+                                                        "nine_slice_left": 0,
+                                                        "nine_slice_right": 0,
+                                                        "nine_slice_top": 0,
+                                                        "nineslice_size": [
+                                                            2,
+                                                            2,
+                                                            2,
+                                                            2
+                                                        ]
+                                                    }
+                                                },
+                                                {
+                                                    "hover@netease_editor_template_namespace.hover": {
+                                                        "is_new_nine_slice": false,
+                                                        "nine_slice_buttom": 0,
+                                                        "nine_slice_left": 0,
+                                                        "nine_slice_right": 0,
+                                                        "nine_slice_top": 0,
+                                                        "nineslice_size": [
+                                                            2,
+                                                            2,
+                                                            2,
+                                                            2
+                                                        ]
+                                                    }
+                                                },
+                                                {
+                                                    "pressed@netease_editor_template_namespace.pressed": {
+                                                        "is_new_nine_slice": false,
+                                                        "nine_slice_buttom": 0,
+                                                        "nine_slice_left": 0,
+                                                        "nine_slice_right": 0,
+                                                        "nine_slice_top": 0,
+                                                        "nineslice_size": [
+                                                            2,
+                                                            2,
+                                                            2,
+                                                            2
+                                                        ]
+                                                    }
+                                                },
+                                                {
+                                                    "button_label@netease_editor_template_namespace.button_label": {}
+                                                }
+                                            ]
+                                        }
+                                    },
+                                    {
+                                        "slow_mode@common.button": {
+                                            "type": "button",
+                                            "$control_alpha": 1.0,
+                                            "$default_texture": "textures/XIAOHELIU/CreatePonder/ui/side_button_bg_default",
+                                            "$hover_texture": "textures/XIAOHELIU/CreatePonder/ui/side_button_bg_hover",
+                                            "$is_new_nine_slice": false,
+                                            "$label_color": [
+                                                1,
+                                                1,
+                                                1
+                                            ],
+                                            "$label_font_scale_factor": 1.0,
+                                            "$label_font_size": "large",
+                                            "$label_layer": 3,
+                                            "$label_offset": [
+                                                0,
+                                                0
+                                            ],
+                                            "$label_text": "",
+                                            "$nine_slice_buttom": 0,
+                                            "$nine_slice_left": 0,
+                                            "$nine_slice_right": 0,
+                                            "$nine_slice_top": 0,
+                                            "$nineslice_size": [
+                                                0,
+                                                0,
+                                                0,
+                                                0
+                                            ],
+                                            "$pressed_button_name": "#ponder_slow_mode",
+                                            "$pressed_texture": "textures/XIAOHELIU/CreatePonder/ui/side_button_bg_pressed",
+                                            "$texture_layer": 2,
+                                            "offset": [
+                                                76.0,
+                                                104.0
+                                            ],
+                                            "size": [
+                                                22.0,
+                                                22.0
+                                            ],
+                                            "layer": 2,
+                                            "button_mappings": [],
+                                            "default_control": "default",
+                                            "hover_control": "hover",
+                                            "is_handle_button_move_event": true,
+                                            "pressed_control": "pressed",
+                                            "bindings": [
+                                                {
+                                                    "binding_type": "collection_details",
+                                                    "binding_collection_name": "",
+                                                    "binding_condition": "always_when_visible"
+                                                }
+                                            ],
+                                            "controls": [
+                                                {
+                                                    "image": {
+                                                        "type": "image",
+                                                        "size": [
+                                                            20.0,
+                                                            20.0
+                                                        ],
+                                                        "layer": 3,
+                                                        "clip_direction": "left",
+                                                        "clip_ratio": 0.0,
+                                                        "texture": "textures/XIAOHELIU/CreatePonder/ui/I_MTD_SLOW_MODE"
+                                                    }
+                                                },
+                                                {
+                                                    "default@netease_editor_template_namespace.default": {
+                                                        "is_new_nine_slice": false,
+                                                        "nine_slice_buttom": 0,
+                                                        "nine_slice_left": 0,
+                                                        "nine_slice_right": 0,
+                                                        "nine_slice_top": 0,
+                                                        "nineslice_size": [
+                                                            2,
+                                                            2,
+                                                            2,
+                                                            2
+                                                        ]
+                                                    }
+                                                },
+                                                {
+                                                    "hover@netease_editor_template_namespace.hover": {
+                                                        "is_new_nine_slice": false,
+                                                        "nine_slice_buttom": 0,
+                                                        "nine_slice_left": 0,
+                                                        "nine_slice_right": 0,
+                                                        "nine_slice_top": 0,
+                                                        "nineslice_size": [
+                                                            2,
+                                                            2,
+                                                            2,
+                                                            2
+                                                        ]
+                                                    }
+                                                },
+                                                {
+                                                    "pressed@netease_editor_template_namespace.pressed": {
+                                                        "is_new_nine_slice": false,
+                                                        "nine_slice_buttom": 0,
+                                                        "nine_slice_left": 0,
+                                                        "nine_slice_right": 0,
+                                                        "nine_slice_top": 0,
+                                                        "nineslice_size": [
+                                                            2,
+                                                            2,
+                                                            2,
+                                                            2
+                                                        ]
+                                                    }
+                                                },
+                                                {
+                                                    "button_label@netease_editor_template_namespace.button_label": {}
+                                                }
+                                            ]
+                                        }
+                                    },
+                                    {
+                                        "close@common.button": {
+                                            "type": "button",
+                                            "$control_alpha": 1.0,
+                                            "$default_texture": "textures/XIAOHELIU/CreatePonder/ui/side_button_bg_default",
+                                            "$hover_texture": "textures/XIAOHELIU/CreatePonder/ui/side_button_bg_hover",
+                                            "$is_new_nine_slice": false,
+                                            "$label_color": [
+                                                1,
+                                                1,
+                                                1
+                                            ],
+                                            "$label_font_scale_factor": 1.0,
+                                            "$label_font_size": "large",
+                                            "$label_layer": 3,
+                                            "$label_offset": [
+                                                0,
+                                                0
+                                            ],
+                                            "$label_text": "",
+                                            "$nine_slice_buttom": 0,
+                                            "$nine_slice_left": 0,
+                                            "$nine_slice_right": 0,
+                                            "$nine_slice_top": 0,
+                                            "$nineslice_size": [
+                                                0,
+                                                0,
+                                                0,
+                                                0
+                                            ],
+                                            "$pressed_button_name": "#ponder_close",
+                                            "$pressed_texture": "textures/XIAOHELIU/CreatePonder/ui/side_button_bg_pressed",
+                                            "$texture_layer": 2,
+                                            "offset": [
+                                                102.0,
+                                                104.0
+                                            ],
+                                            "size": [
+                                                22.0,
+                                                22.0
+                                            ],
+                                            "layer": 2,
+                                            "button_mappings": [],
+                                            "default_control": "default",
+                                            "hover_control": "hover",
+                                            "is_handle_button_move_event": true,
+                                            "pressed_control": "pressed",
+                                            "bindings": [
+                                                {
+                                                    "binding_type": "collection_details",
+                                                    "binding_collection_name": "",
+                                                    "binding_condition": "always_when_visible"
+                                                }
+                                            ],
+                                            "controls": [
+                                                {
+                                                    "image": {
+                                                        "type": "image",
+                                                        "size": [
+                                                            20.0,
+                                                            20.0
+                                                        ],
+                                                        "layer": 3,
+                                                        "clip_direction": "left",
+                                                        "clip_ratio": 0.0,
+                                                        "texture": "textures/XIAOHELIU/CreatePonder/ui/I_DISABLE"
+                                                    }
+                                                },
+                                                {
+                                                    "default@netease_editor_template_namespace.default": {
+                                                        "is_new_nine_slice": false,
+                                                        "nine_slice_buttom": 0,
+                                                        "nine_slice_left": 0,
+                                                        "nine_slice_right": 0,
+                                                        "nine_slice_top": 0,
+                                                        "nineslice_size": [
+                                                            2,
+                                                            2,
+                                                            2,
+                                                            2
+                                                        ]
+                                                    }
+                                                },
+                                                {
+                                                    "hover@netease_editor_template_namespace.hover": {
+                                                        "is_new_nine_slice": false,
+                                                        "nine_slice_buttom": 0,
+                                                        "nine_slice_left": 0,
+                                                        "nine_slice_right": 0,
+                                                        "nine_slice_top": 0,
+                                                        "nineslice_size": [
+                                                            2,
+                                                            2,
+                                                            2,
+                                                            2
+                                                        ]
+                                                    }
+                                                },
+                                                {
+                                                    "pressed@netease_editor_template_namespace.pressed": {
+                                                        "is_new_nine_slice": false,
+                                                        "nine_slice_buttom": 0,
+                                                        "nine_slice_left": 0,
+                                                        "nine_slice_right": 0,
+                                                        "nine_slice_top": 0,
+                                                        "nineslice_size": [
+                                                            2,
+                                                            2,
+                                                            2,
+                                                            2
+                                                        ]
+                                                    }
+                                                },
+                                                {
+                                                    "button_label@netease_editor_template_namespace.button_label": {}
+                                                }
+                                            ]
+                                        }
+                                    },
+                                    {
+                                        "netease_paper_doll": {
+                                            "type": "custom",
+                                            "renderer": "netease_paper_doll_renderer",
+                                            "offset": [
+                                                0.0,
+                                                -16.0
+                                            ],
+                                            "size": [
+                                                128.0,
+                                                128.0
+                                            ],
+                                            "layer": 1,
+                                            "enable_scissor_test": false,
+                                            "rotation": "freedom_gesture",
+                                            "screen_scale": 1.0
+                                        }
+                                    }
+                                ]
+                            }
+                        }
+                    ]
+                }
+            }
+        ],
+        "is_showing_menu": true
+    },
+    "namespace": "ponder_scene"
+}

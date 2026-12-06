@@ -1,0 +1,21 @@
+{
+    "authors": "追梦次方-Studio",
+    "ModName": "思索",
+    "creation_timestamp": "2026.12.04",
+    "resource_pack_uuid": "293fcb8a-4542-4217-8b40-b3c517ccb8a2",
+    "min_engine_version": [
+        1,
+        18,
+        0
+    ],
+    "ModVersion": [
+        1,
+        0,
+        0
+    ],
+    "use_ModSDK": true,
+    "use_ScriptAPI": false,
+    "behavior_pack_uuid": "6256dabf-f138-4b61-87d7-86f6c37fcfa2",
+    "namespace_prefix": "xh_create",
+    "ModScript": "ZmcfCreatePonderScripts.modMain"
+}

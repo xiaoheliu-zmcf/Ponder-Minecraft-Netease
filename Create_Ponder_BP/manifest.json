@@ -1,0 +1,29 @@
+{
+    "format_version": 2,
+    "header": {
+        "description": "by 追梦次方-Studio",
+        "min_engine_version": [
+            1,
+            18,
+            0
+        ],
+        "name": "思索",
+        "uuid": "6256dabf-f138-4b61-87d7-86f6c37fcfa2",
+        "version": [
+            1,
+            0,
+            0
+        ]
+    },
+    "modules": [
+        {
+            "type": "data",
+            "uuid": "1506f71b-49c3-42b8-aa2d-385a65d16ee1",
+            "version": [
+                1,
+                0,
+                0
+            ]
+        }
+    ]
+}

@@ -1,0 +1,32 @@
+{
+	"format_version": "1.8.0",
+	"animations": {
+		"animation.xh_create.creative_motor.ponder_scene_0.work": {
+			"loop": true,
+			"animation_length": 4,
+			"bones": {
+				"rpm": {
+					"rotation": {
+						"0.0": [0, 0, 0],
+						"4.0": [0, 0, 360]
+					}
+				},
+				"shaft2": {
+					"rotation": [0, 0, 0]
+				},
+				"rpm2": {
+					"rotation": {
+						"0.0": [0, 0, 0],
+						"4.0": [0, 0, -360]
+					}
+				},
+				"shaft3": {
+					"rotation": {
+						"0.0": [0, 0, 0],
+						"4.0": [0, 0, 360]
+					}
+				}
+			}
+		}
+	}
+}
