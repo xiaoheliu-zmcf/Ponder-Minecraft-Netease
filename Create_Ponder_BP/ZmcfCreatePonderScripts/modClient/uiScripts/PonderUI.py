@@ -1,14 +1,6 @@
 # -*- coding: utf-8 -*-
 #作者: 追梦次方-Studio
 
-"""
-[版权声明]
-本项目的所有版权归追梦次方-Studio所有
-[警告]
-如果你能看到该脚本的明文,且不属于团队成员,说明你通过反编译手段或通过其他手段获取了该项目的脚本源代码,版权归追梦次方-Studio所有,请立即删除.
-请不要洗稿或二次打包并发布,该行为侵犯了我方的著作权属于违法行为
-"""
-
 import mod.client.extraClientApi as clientApi
 
 ScreenNode = clientApi.GetScreenNodeCls()
@@ -53,7 +45,6 @@ class PonderUI(ScreenNode):
         print('[思索] PonderUI.__init__ itemId=%s scene=%s' % (self.itemId, bool(self.scene)))
 
     def _get(self, path):
-        # 模板控件(@xxx)在不同版本里可能保留或省略后缀，两种路径都尝试一次
         for p in (path, path.split('@', 1)[0]):
             try:
                 node = self.GetBaseUIControl(p)
@@ -171,7 +162,6 @@ class PonderUI(ScreenNode):
 
     @ViewBinder.binding(ViewBinder.BF_ButtonClickUp, '#ponder_close')
     def OnCloseBinding(self, args=None):
-        # 供 ESC(button_mappings) 派发的 #ponder_close 使用，与显式绑定共用幂等逻辑
         return self.OnClose(args)
 
     def OnPause(self, args=None):
@@ -264,5 +254,3 @@ class PonderUI(ScreenNode):
             return
         step = 0.004 if self._slow else (0.03 if self._fast else 0.012)
         self._setProgress(self._progress + step)
-        # 场景动画由实体自带的 loop 动画驱动，这里不再重复 RenderEntity，
-        # 否则会覆盖纸娃娃 freedom_gesture 的自由拖拽角度。
